@@ -1,0 +1,9 @@
+.table4, .table4 th, .table4 td {
+  border: 1px dashed black;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.Lunch{
+    writing-mode: vertical-rl;
+}
